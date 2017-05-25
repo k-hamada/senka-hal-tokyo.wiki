@@ -1,5 +1,3 @@
-# Protocol
-
 CL : クライアント
 SV : サーバ
 
