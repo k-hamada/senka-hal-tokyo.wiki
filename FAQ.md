@@ -18,6 +18,7 @@
 * 良くわからないけど上手く動かない
   * コンソールにエラーは出ていませんか？
   * コンソールではスクリプト名の後ろにエラーが発生した行数が出るので確認してみましょう
+  * ![console_error](https://github.com/k-hamada/HAL/wiki/images/console_error.png "console_error")
 
 * コンソールの出し方が分からない
   * `Window` -> `Console` で表示できます
@@ -29,9 +30,11 @@
 * `Can't add script` と表示されてコンポーネントを追加できない
   * スクリプトのファイル名とクラス名は一致していますか？
   * 異なっていると追加できないので揃えてください
+  * ![cant_add_script](https://github.com/k-hamada/HAL/wiki/images/cant_add_script.png "cant_add_script")
 
 * Unityのレイアウトが見づらい
   * エディタ画面の左上の `Layout` と書かれているプルダウンからプリセット変更が可能です(Defaultが見やすいかも)
+  * ![switch_layout](https://github.com/k-hamada/HAL/wiki/images/switch_layout.png "switch_layout")
 
 * スクリプト編集時のエディタを変更したい
   * `Edit` -> `Preferences` の `External Tools` -> `External Script Editor` からエディタを指定しましょう
