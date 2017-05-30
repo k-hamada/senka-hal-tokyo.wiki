@@ -28,8 +28,20 @@ CL から `Login` が送られてきたら CL に送信する
 new RPC.PlayerUpdate(new RPC.PlayerUpdatePayload(userId, position)) // int userId, Position position
 ```
 
+### Position
+位置情報
+```cs
+new Position(0.0f, 1.0f, 2.5f) // float x, float y, float z
+```
+
 ## Sync
 全プレイヤー位置通知(SV->CL)
 ```cs
 new RPC.Sync(new RPC.SyncPayload(players)) // List<Player> players
+```
+
+### Player
+プレイヤー情報
+```cs
+new Player(userId, position) // int id, Position position
 ```
