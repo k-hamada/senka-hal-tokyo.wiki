@@ -33,7 +33,7 @@
   * ![cant_add_script](https://github.com/k-hamada/HAL/wiki/images/cant_add_script.png "cant_add_script")
 
 * Unityのレイアウトが見づらい
-  * エディタ画面の左上の `Layout` と書かれているプルダウンからプリセット変更が可能です(Defaultが見やすいかも)
+  * エディタ画面の右上の `Layout` と書かれているプルダウンからプリセット変更が可能です(Defaultが見やすいかも)
   * ![switch_layout](https://github.com/k-hamada/HAL/wiki/images/switch_layout.png "switch_layout")
 
 * スクリプト編集時のエディタを変更したい
