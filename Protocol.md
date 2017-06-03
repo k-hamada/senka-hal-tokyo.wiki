@@ -35,7 +35,7 @@ new Position(0.0f, 1.0f, 2.5f) // float x, float y, float z
 ```
 
 ## Sync
-全プレイヤー位置通知(SV->CL)
+前回から位置が変更されたプレイヤーの位置通知(SV->CL)
 ```cs
 new RPC.Sync(new RPC.SyncPayload(players)) // List<Player> players
 ```
